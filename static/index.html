@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSV Query Engine</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+
+        <div class="top_container">
+            <div class="image_container">
+                <img class="logo" src="/static/sql.png">
+            </div>
+                    
+        <h1 class="top_title"> CSV Query Engine</h1>
+    </div>
+    
+    <main class="main_container">
+        <div class="main_top">
+            <form id="uploadForm" enctype="multipart/form-data">
+                <input class = "input_type" type="file" name="csv_files" multiple accept=".csv">
+                <button class = "btn-type1" type="submit">Upload CSVs</button>
+            </form>
+    </div>   
+
+    <textarea id="query" rows="5" cols="80" placeholder="Write your SQL-like query here..."></textarea><br>
+    <button class = "btn-type2" onclick="runQuery()">Run Query</button>
+
+    <pre id="results"></pre>
+    
+    </main>
+    
+    <footer class="footer_container">
+        &copy; CSV Query Engine.  all rights are reserved!
+    </footer>
+
+    </div>
+    
+
+    <script src="/static/main.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSV Query Engine</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="top_container">
+        <div class="image_container">
+            <img class="logo" src="/static/sql.png">
+        </div>
+        <h1 class="top_title">CSV Query Engine</h1>
+    </div>
+
+    <main class="main_container">
+
+        <form id="uploadForm">
+            <input class="input_type" type="file" name="csv_files" multiple>
+            <button class="btn-type1" type="submit">Upload CSVs</button>
+        </form>
+
+        <textarea id="query" rows="5" cols="80"
+        placeholder="Write query here ....."></textarea>
+
+        <button class="btn-type2" onclick="runQuery()">Run Query</button>
+
+        <pre id="results"></pre>
+
+    </main>
+
+    <footer class="footer_container">
+        © CSV Query Engine
+    </footer>
+
+</div>
+
+<script src="/static/main.js"></script>
+
+</body>
+</html> -->
