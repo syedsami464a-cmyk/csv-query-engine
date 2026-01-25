@@ -22,8 +22,10 @@ def upload_csv():
     for file in files:
         path = os.path.join(UPLOAD_FOLDER, file.filename)
         file.save(path)
-        tables[file.filename] = pd.read_csv(path)
-
+        df = pd.read_csv(path)
+        df = df.loc[:, ~df.columns.str.contains("^Unnamed")]
+        tables[file.filename] = df
+        
     print("Tables loaded:", tables.keys())
     return jsonify({"message": "CSV uploaded successfully"})
 
